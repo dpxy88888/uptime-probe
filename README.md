@@ -47,3 +47,12 @@ Python 3.8+
 ## License
 
 MIT
+
+## Roadmap
+
+- Concurrent checks with a worker pool
+- Optional per-URL expected status codes
+- Color output when attached to a terminal
+
+
+
